@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Applications\\Docker\\ProdApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AD481F3F-CE1E-4153-CAE7-2FECEE3841F8}|ProdApi\\ProdApi.csproj|d:\\applications\\docker\\prodapi\\prodapi\\docker-compose.yaml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{AD481F3F-CE1E-4153-CAE7-2FECEE3841F8}|ProdApi\\ProdApi.csproj|solutionrelative:prodapi\\docker-compose.yaml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD481F3F-CE1E-4153-CAE7-2FECEE3841F8}|ProdApi\\ProdApi.csproj|d:\\applications\\docker\\prodapi\\prodapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AD481F3F-CE1E-4153-CAE7-2FECEE3841F8}|ProdApi\\ProdApi.csproj|solutionrelative:prodapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD481F3F-CE1E-4153-CAE7-2FECEE3841F8}|ProdApi\\ProdApi.csproj|d:\\applications\\docker\\prodapi\\prodapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AD481F3F-CE1E-4153-CAE7-2FECEE3841F8}|ProdApi\\ProdApi.csproj|solutionrelative:prodapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD481F3F-CE1E-4153-CAE7-2FECEE3841F8}|ProdApi\\ProdApi.csproj|d:\\applications\\docker\\prodapi\\prodapi\\prodapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{AD481F3F-CE1E-4153-CAE7-2FECEE3841F8}|ProdApi\\ProdApi.csproj|solutionrelative:prodapi\\prodapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD481F3F-CE1E-4153-CAE7-2FECEE3841F8}|ProdApi\\ProdApi.csproj|d:\\applications\\docker\\prodapi\\prodapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD481F3F-CE1E-4153-CAE7-2FECEE3841F8}|ProdApi\\ProdApi.csproj|solutionrelative:prodapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD481F3F-CE1E-4153-CAE7-2FECEE3841F8}|ProdApi\\ProdApi.csproj|d:\\applications\\docker\\prodapi\\prodapi\\prodapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AD481F3F-CE1E-4153-CAE7-2FECEE3841F8}|ProdApi\\ProdApi.csproj|solutionrelative:prodapi\\prodapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD481F3F-CE1E-4153-CAE7-2FECEE3841F8}|ProdApi\\ProdApi.csproj|d:\\applications\\docker\\prodapi\\prodapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD481F3F-CE1E-4153-CAE7-2FECEE3841F8}|ProdApi\\ProdApi.csproj|solutionrelative:prodapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD481F3F-CE1E-4153-CAE7-2FECEE3841F8}|ProdApi\\ProdApi.csproj|d:\\applications\\docker\\prodapi\\prodapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD481F3F-CE1E-4153-CAE7-2FECEE3841F8}|ProdApi\\ProdApi.csproj|solutionrelative:prodapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD481F3F-CE1E-4153-CAE7-2FECEE3841F8}|ProdApi\\ProdApi.csproj|d:\\applications\\docker\\prodapi\\prodapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AD481F3F-CE1E-4153-CAE7-2FECEE3841F8}|ProdApi\\ProdApi.csproj|solutionrelative:prodapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProdApi",
+              "DocumentMoniker": "D:\\Applications\\Docker\\ProdApi\\ProdApi\\ProdApi.csproj",
+              "RelativeDocumentMoniker": "ProdApi\\ProdApi.csproj",
+              "ToolTip": "D:\\Applications\\Docker\\ProdApi\\ProdApi\\ProdApi.csproj",
+              "RelativeToolTip": "ProdApi\\ProdApi.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-18T06:00:54.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\Applications\\Docker\\ProdApi\\ProdApi\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ProdApi\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\Applications\\Docker\\ProdApi\\ProdApi\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ProdApi\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T05:32:23.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Applications\\Docker\\ProdApi\\ProdApi\\Program.cs",
+              "RelativeDocumentMoniker": "ProdApi\\Program.cs",
+              "ToolTip": "D:\\Applications\\Docker\\ProdApi\\ProdApi\\Program.cs",
+              "RelativeToolTip": "ProdApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T05:12:27.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Applications\\Docker\\ProdApi\\ProdApi\\appsettings.json",
+              "RelativeDocumentMoniker": "ProdApi\\appsettings.json",
+              "ToolTip": "D:\\Applications\\Docker\\ProdApi\\ProdApi\\appsettings.json",
+              "RelativeToolTip": "ProdApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-18T05:11:28.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Applications\\Docker\\ProdApi\\ProdApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ProdApi\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Applications\\Docker\\ProdApi\\ProdApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ProdApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-18T05:11:21.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "docker-compose.yaml",
+              "DocumentMoniker": "D:\\Applications\\Docker\\ProdApi\\ProdApi\\docker-compose.yaml",
+              "RelativeDocumentMoniker": "ProdApi\\docker-compose.yaml",
+              "ToolTip": "D:\\Applications\\Docker\\ProdApi\\ProdApi\\docker-compose.yaml",
+              "RelativeToolTip": "ProdApi\\docker-compose.yaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-05-18T05:08:58.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProdApi",
+              "DocumentMoniker": "D:\\Applications\\Docker\\ProdApi\\ProdApi\\ProdApi.csproj",
+              "RelativeDocumentMoniker": "ProdApi\\ProdApi.csproj",
+              "ToolTip": "D:\\Applications\\Docker\\ProdApi\\ProdApi\\ProdApi.csproj",
+              "RelativeToolTip": "ProdApi\\ProdApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-18T05:07:54.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\Applications\\Docker\\ProdApi\\ProdApi\\Dockerfile",
+              "RelativeDocumentMoniker": "ProdApi\\Dockerfile",
+              "ToolTip": "D:\\Applications\\Docker\\ProdApi\\ProdApi\\Dockerfile",
+              "RelativeToolTip": "ProdApi\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-18T05:07:37.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Applications\\Docker\\ProdApi\\ProdApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ProdApi\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Applications\\Docker\\ProdApi\\ProdApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ProdApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBQAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T05:05:23.305Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
